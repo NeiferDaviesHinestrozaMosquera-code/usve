@@ -1,0 +1,124 @@
+{
+  "navigation": {
+    "home": "Inicio",
+    "vehicles": "Vehículos",
+    "sell": "Vender",
+    "financing": "Financiación",
+    "contact": "Contacto",
+    "publishVehicle": "Publicar Vehículo",
+    "search": "Buscar",
+    "favorites": "Favoritos",
+    "profile": "Perfil"
+  },
+  "hero": {
+    "title": "Encuentra tu",
+    "titleHighlight": "vehículo perfecto",
+    "subtitle": "La plataforma más avanzada para comprar y vender vehículos usados. Tecnología de vanguardia, precios justos y experiencia excepcional.",
+    "searchPlaceholder": "Buscar por marca, modelo o año...",
+    "location": "Ubicación",
+    "searchButton": "Buscar",
+    "advancedFilters": "Filtros avanzados",
+    "priceRange": "Precio: €5,000 - €50,000",
+    "yearRange": "Año: 2018+",
+    "mileageRange": "Km: < 100,000"
+  },
+  "categories": {
+    "sedan": "Sedán",
+    "suv": "SUV",
+    "sports": "Deportivo",
+    "family": "Familiar",
+    "available": "disponibles"
+  },
+  "stats": {
+    "vehicles": "Vehículos disponibles",
+    "satisfaction": "Satisfacción del cliente",
+    "rating": "Valoración promedio"
+  },
+  "vehicles": {
+    "featured": "Vehículos",
+    "featuredHighlight": "Destacados",
+    "featuredDescription": "Descubre nuestra selección de vehículos premium, cuidadosamente verificados y listos para su nuevo propietario.",
+    "viewDetails": "Ver Detalles",
+    "contact": "Contactar",
+    "viewAll": "Ver Todos los Vehículos",
+    "scheduleAppointment": "Agendar Cita"
+  },
+  "technology": {
+    "title": "Tecnología de",
+    "titleHighlight": "Vanguardia",
+    "subtitle": "Revolucionamos la experiencia de compra y venta de vehículos con tecnología avanzada, procesos automatizados y una interfaz intuitiva.",
+    "3dTitle": "Visualización 3D Interactiva",
+    "3dDescription": "Explora cada vehículo en detalle con nuestra tecnología de visualización 3D. Rota, acerca y examina cada aspecto antes de tomar tu decisión.",
+    "360View": "Vista 360° completa",
+    "highResolution": "Detalles de alta resolución",
+    "realTimeInteraction": "Interacción en tiempo real",
+    "explore3D": "Explorar Tecnología 3D"
+  },
+  "features": {
+    "verification": {
+      "title": "Verificación Completa",
+      "description": "Cada vehículo pasa por una inspección de 150 puntos antes de ser listado."
+    },
+    "fastProcess": {
+      "title": "Proceso Rápido",
+      "description": "Compra o vende tu vehículo en menos de 24 horas con nuestro proceso optimizado."
+    },
+    "warranty": {
+      "title": "Garantía Premium",
+      "description": "Todos nuestros vehículos incluyen garantía extendida y soporte post-venta."
+    },
+    "community": {
+      "title": "Comunidad Activa",
+      "description": "Únete a más de 50,000 usuarios satisfechos en nuestra plataforma."
+    }
+  },
+  "numbersSection": {
+    "title": "Números que Hablan",
+    "subtitle": "Nuestra trayectoria de éxito respaldada por datos reales",
+    "vehiclesSold": "Vehículos Vendidos",
+    "satisfaction": "Satisfacción",
+    "averageHours": "Horas Promedio",
+    "rating": "Valoración"
+  },
+  "appointment": {
+    "title": "Agendar Cita",
+    "appointmentType": "Tipo de cita",
+    "viewing": "Ver vehículo",
+    "testDrive": "Prueba de manejo",
+    "inspection": "Inspección técnica",
+    "paperwork": "Trámites de compra",
+    "fullName": "Nombre completo",
+    "phone": "Teléfono",
+    "email": "Email",
+    "preferredDate": "Fecha preferida",
+    "preferredTime": "Hora preferida",
+    "location": "Ubicación",
+    "additionalMessage": "Mensaje adicional (opcional)",
+    "cancel": "Cancelar",
+    "schedule": "Agendar Cita",
+    "sending": "Enviando...",
+    "success": "¡Cita Agendada!",
+    "successMessage": "Hemos recibido tu solicitud. Te contactaremos pronto para confirmar los detalles."
+  },
+  "locations": {
+    "madrid": "Madrid",
+    "barcelona": "Barcelona",
+    "valencia": "Valencia",
+    "seville": "Sevilla"
+  },
+  "fuel": {
+    "diesel": "Diésel",
+    "gasoline": "Gasolina",
+    "hybrid": "Híbrido",
+    "electric": "Eléctrico"
+  },
+  "common": {
+    "year": "Año",
+    "mileage": "Kilometraje",
+    "price": "Precio",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito"
+  }
+}
+

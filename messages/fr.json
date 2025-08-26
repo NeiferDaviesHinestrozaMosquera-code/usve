@@ -1,0 +1,124 @@
+{
+  "navigation": {
+    "home": "Accueil",
+    "vehicles": "Véhicules",
+    "sell": "Vendre",
+    "financing": "Financement",
+    "contact": "Contact",
+    "publishVehicle": "Publier Véhicule",
+    "search": "Rechercher",
+    "favorites": "Favoris",
+    "profile": "Profil"
+  },
+  "hero": {
+    "title": "Trouvez votre",
+    "titleHighlight": "véhicule parfait",
+    "subtitle": "La plateforme la plus avancée pour acheter et vendre des véhicules d'occasion. Technologie de pointe, prix équitables et expérience exceptionnelle.",
+    "searchPlaceholder": "Rechercher par marque, modèle ou année...",
+    "location": "Localisation",
+    "searchButton": "Rechercher",
+    "advancedFilters": "Filtres avancés",
+    "priceRange": "Prix: €5,000 - €50,000",
+    "yearRange": "Année: 2018+",
+    "mileageRange": "Km: < 100,000"
+  },
+  "categories": {
+    "sedan": "Berline",
+    "suv": "SUV",
+    "sports": "Sport",
+    "family": "Familiale",
+    "available": "disponibles"
+  },
+  "stats": {
+    "vehicles": "Véhicules disponibles",
+    "satisfaction": "Satisfaction client",
+    "rating": "Note moyenne"
+  },
+  "vehicles": {
+    "featured": "Véhicules",
+    "featuredHighlight": "En Vedette",
+    "featuredDescription": "Découvrez notre sélection de véhicules premium, soigneusement vérifiés et prêts pour leur nouveau propriétaire.",
+    "viewDetails": "Voir Détails",
+    "contact": "Contacter",
+    "viewAll": "Voir Tous les Véhicules",
+    "scheduleAppointment": "Prendre Rendez-vous"
+  },
+  "technology": {
+    "title": "Technologie de",
+    "titleHighlight": "Pointe",
+    "subtitle": "Nous révolutionnons l'expérience d'achat et de vente de véhicules avec une technologie avancée, des processus automatisés et une interface intuitive.",
+    "3dTitle": "Visualisation 3D Interactive",
+    "3dDescription": "Explorez chaque véhicule en détail avec notre technologie de visualisation 3D. Faites pivoter, zoomez et examinez chaque aspect avant de prendre votre décision.",
+    "360View": "Vue 360° complète",
+    "highResolution": "Détails haute résolution",
+    "realTimeInteraction": "Interaction en temps réel",
+    "explore3D": "Explorer la Technologie 3D"
+  },
+  "features": {
+    "verification": {
+      "title": "Vérification Complète",
+      "description": "Chaque véhicule subit une inspection de 150 points avant d'être listé."
+    },
+    "fastProcess": {
+      "title": "Processus Rapide",
+      "description": "Achetez ou vendez votre véhicule en moins de 24 heures avec notre processus optimisé."
+    },
+    "warranty": {
+      "title": "Garantie Premium",
+      "description": "Tous nos véhicules incluent une garantie étendue et un support après-vente."
+    },
+    "community": {
+      "title": "Communauté Active",
+      "description": "Rejoignez plus de 50 000 utilisateurs satisfaits sur notre plateforme."
+    }
+  },
+  "numbersSection": {
+    "title": "Des Chiffres qui Parlent",
+    "subtitle": "Notre parcours de succès soutenu par des données réelles",
+    "vehiclesSold": "Véhicules Vendus",
+    "satisfaction": "Satisfaction",
+    "averageHours": "Heures Moyennes",
+    "rating": "Évaluation"
+  },
+  "appointment": {
+    "title": "Prendre Rendez-vous",
+    "appointmentType": "Type de rendez-vous",
+    "viewing": "Voir véhicule",
+    "testDrive": "Essai routier",
+    "inspection": "Inspection technique",
+    "paperwork": "Paperasserie d'achat",
+    "fullName": "Nom complet",
+    "phone": "Téléphone",
+    "email": "Email",
+    "preferredDate": "Date préférée",
+    "preferredTime": "Heure préférée",
+    "location": "Localisation",
+    "additionalMessage": "Message supplémentaire (optionnel)",
+    "cancel": "Annuler",
+    "schedule": "Prendre Rendez-vous",
+    "sending": "Envoi en cours...",
+    "success": "Rendez-vous Programmé!",
+    "successMessage": "Nous avons reçu votre demande. Nous vous contacterons bientôt pour confirmer les détails."
+  },
+  "locations": {
+    "madrid": "Madrid",
+    "barcelona": "Barcelone",
+    "valencia": "Valence",
+    "seville": "Séville"
+  },
+  "fuel": {
+    "diesel": "Diesel",
+    "gasoline": "Essence",
+    "hybrid": "Hybride",
+    "electric": "Électrique"
+  },
+  "common": {
+    "year": "Année",
+    "mileage": "Kilométrage",
+    "price": "Prix",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès"
+  }
+}
+

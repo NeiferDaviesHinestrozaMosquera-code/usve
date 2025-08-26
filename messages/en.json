@@ -1,0 +1,124 @@
+{
+  "navigation": {
+    "home": "Home",
+    "vehicles": "Vehicles",
+    "sell": "Sell",
+    "financing": "Financing",
+    "contact": "Contact",
+    "publishVehicle": "Publish Vehicle",
+    "search": "Search",
+    "favorites": "Favorites",
+    "profile": "Profile"
+  },
+  "hero": {
+    "title": "Find your",
+    "titleHighlight": "perfect vehicle",
+    "subtitle": "The most advanced platform for buying and selling used vehicles. Cutting-edge technology, fair prices and exceptional experience.",
+    "searchPlaceholder": "Search by brand, model or year...",
+    "location": "Location",
+    "searchButton": "Search",
+    "advancedFilters": "Advanced filters",
+    "priceRange": "Price: €5,000 - €50,000",
+    "yearRange": "Year: 2018+",
+    "mileageRange": "Km: < 100,000"
+  },
+  "categories": {
+    "sedan": "Sedan",
+    "suv": "SUV",
+    "sports": "Sports",
+    "family": "Family",
+    "available": "available"
+  },
+  "stats": {
+    "vehicles": "Available vehicles",
+    "satisfaction": "Customer satisfaction",
+    "rating": "Average rating"
+  },
+  "vehicles": {
+    "featured": "Featured",
+    "featuredHighlight": "Vehicles",
+    "featuredDescription": "Discover our selection of premium vehicles, carefully verified and ready for their new owner.",
+    "viewDetails": "View Details",
+    "contact": "Contact",
+    "viewAll": "View All Vehicles",
+    "scheduleAppointment": "Schedule Appointment"
+  },
+  "technology": {
+    "title": "Cutting-edge",
+    "titleHighlight": "Technology",
+    "subtitle": "We revolutionize the vehicle buying and selling experience with advanced technology, automated processes and an intuitive interface.",
+    "3dTitle": "Interactive 3D Visualization",
+    "3dDescription": "Explore each vehicle in detail with our 3D visualization technology. Rotate, zoom and examine every aspect before making your decision.",
+    "360View": "Complete 360° view",
+    "highResolution": "High resolution details",
+    "realTimeInteraction": "Real-time interaction",
+    "explore3D": "Explore 3D Technology"
+  },
+  "features": {
+    "verification": {
+      "title": "Complete Verification",
+      "description": "Each vehicle undergoes a 150-point inspection before being listed."
+    },
+    "fastProcess": {
+      "title": "Fast Process",
+      "description": "Buy or sell your vehicle in less than 24 hours with our optimized process."
+    },
+    "warranty": {
+      "title": "Premium Warranty",
+      "description": "All our vehicles include extended warranty and after-sales support."
+    },
+    "community": {
+      "title": "Active Community",
+      "description": "Join more than 50,000 satisfied users on our platform."
+    }
+  },
+  "numbersSection": {
+    "title": "Numbers That Speak",
+    "subtitle": "Our track record of success backed by real data",
+    "vehiclesSold": "Vehicles Sold",
+    "satisfaction": "Satisfaction",
+    "averageHours": "Average Hours",
+    "rating": "Rating"
+  },
+  "appointment": {
+    "title": "Schedule Appointment",
+    "appointmentType": "Appointment type",
+    "viewing": "View vehicle",
+    "testDrive": "Test drive",
+    "inspection": "Technical inspection",
+    "paperwork": "Purchase paperwork",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "email": "Email",
+    "preferredDate": "Preferred date",
+    "preferredTime": "Preferred time",
+    "location": "Location",
+    "additionalMessage": "Additional message (optional)",
+    "cancel": "Cancel",
+    "schedule": "Schedule Appointment",
+    "sending": "Sending...",
+    "success": "Appointment Scheduled!",
+    "successMessage": "We have received your request. We will contact you soon to confirm the details."
+  },
+  "locations": {
+    "madrid": "Madrid",
+    "barcelona": "Barcelona",
+    "valencia": "Valencia",
+    "seville": "Seville"
+  },
+  "fuel": {
+    "diesel": "Diesel",
+    "gasoline": "Gasoline",
+    "hybrid": "Hybrid",
+    "electric": "Electric"
+  },
+  "common": {
+    "year": "Year",
+    "mileage": "Mileage",
+    "price": "Price",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  }
+}
+
