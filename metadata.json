@@ -1,0 +1,6 @@
+{
+  "name": "AutoElite",
+  "description": "Plataforma premium interactiva 3D para la compra y venta de vehículos usados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
